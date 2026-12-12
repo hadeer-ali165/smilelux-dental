@@ -1,0 +1,96 @@
+{
+  "brand": "SmileLux",
+  "brandFull": "SmileLux Dental Clinic",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "doctors": "Our Doctors",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "book": "Book Appointment"
+  },
+  "hero": {
+    "badge": "Healthy Smile .. Brighter Life ✨",
+    "titleBefore": "Expert Dental Care for a",
+    "titleHighlight": "Perfect",
+    "titleAfter": "Smile",
+    "sub": "Advanced Dental Surgery & Cosmetic Solutions with the Latest Technology.",
+    "cta": "Book Your Appointment",
+    "explore": "Explore Services",
+    "scroll": "Scroll Down",
+    "chat": "How can we help you?"
+  },
+  "features": [
+    { "title": "Premium Quality Care" },
+    { "title": "Sterilization & Safety First" },
+    { "title": "Cosmetic Dentistry Experts" },
+    { "title": "Natural & Beautiful Results" },
+    { "title": "24/7 Support" }
+  ],
+  "services": {
+    "eyebrow": "OUR SERVICES",
+    "titleBefore": "Comprehensive",
+    "titleHighlight": "Dental",
+    "titleAfter": "Solutions",
+    "sub": "From routine care to advanced cosmetic procedures.",
+    "items": [
+      { "title": "General Dentistry" },
+      { "title": "Orthodontics" },
+      { "title": "Cosmetic Dentistry" },
+      { "title": "Dental Implants" },
+      { "title": "Teeth Whitening" },
+      { "title": "Smile Makeover" }
+    ]
+  },
+  "about": {
+    "eyebrow": "ABOUT OUR CLINIC",
+    "titleBefore": "Where Expertise Meets",
+    "titleHighlight": "Aesthetic Care",
+    "body": "At SmileLux, we combine advanced dental technology with personalized care to create healthy, beautiful smiles that last a lifetime.",
+    "learn": "Learn More",
+    "stats": [
+      { "value": "15+", "label": "Years of Experience" },
+      { "value": "20K+", "label": "Happy Patients" },
+      { "value": "98%", "label": "Success Rate" }
+    ]
+  },
+  "testimonials": {
+    "title": "What Our Patients Say",
+    "items": [
+      {
+        "name": "Sarah Ahmed",
+        "text": "The smile makeover exceeded every expectation. The clinic feels futuristic and the team is incredibly kind."
+      },
+      {
+        "name": "Ahmed Mahmoud",
+        "text": "Implant surgery was smooth and painless. I finally feel confident again."
+      },
+      {
+        "name": "Nour Hassan",
+        "text": "Whitening and veneers look completely natural. Highly recommend SmileLux."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Book Your Visit",
+    "sub": "Tell us what you need — we reply within one business day.",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Send Request"
+  },
+  "footer": {
+    "tagline": "Expert dental surgery & cosmetic care with the latest technology.",
+    "quick": "Quick Links",
+    "contactTitle": "Contact Us",
+    "newsletter": "Newsletter",
+    "newsletterSub": "Get smile tips & offers.",
+    "phone": "+20 100 000 0000",
+    "email": "hello@smilelux.clinic",
+    "address": "12 Nile Corniche, Cairo",
+    "rights": "All Rights Reserved."
+  }
+}
